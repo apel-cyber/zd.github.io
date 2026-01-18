@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML + CSS</title>
+
+  <style>
+    body {
+      background-color: lightyellow;
+      font-family: Arial;
+    }
+
+    h1 {
+      color: blue;
+      text-align: center;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>Halo Dunia!</h1>
+  <p>HTML dan CSS digabung 😄</p>
+
+</body>
+</html>
